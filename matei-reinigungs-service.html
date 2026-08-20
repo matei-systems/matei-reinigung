@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reinigung Graz | Matei Reinigungs Service – Büro, Firma & Privat</title>
+<meta name="description" content="Professionelle Gebäudereinigung in Graz, Graz-Umgebung & Linz-Land. Büro-, Schul-, Gewerbe- & Privatreinigung – zuverlässig, gründlich, familiengeführt. Jetzt auf WhatsApp anfragen." />
+<meta name="keywords" content="Reinigung Graz, Reinigungsservice Graz, Gebäudereinigung Graz-Umgebung, Büroreinigung Linz-Land, Schulreinigung, Putzfirma Graz" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.matei-reinigung.at/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Matei Reinigungs Service" />
+<meta property="og:title" content="Matei Reinigungs Service – Reinigung Graz, Graz-Umgebung & Linz-Land" />
+<meta property="og:description" content="Familiengeführter Reinigungsservice für Büros, Schulen, Firmen und Privathaushalte. Zuverlässig, gründlich, kostengünstig." />
+<meta property="og:image" content="https://images.unsplash.com/photo-1745015446589-7ee6f702d8c1?auto=format&fit=crop&w=1200&q=80" />
+<meta property="og:locale" content="de_AT" />
+<meta name="theme-color" content="#20242B" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='14' r='9' fill='%238ECAE6'/%3E%3Ccircle cx='20' cy='20' r='8.5' fill='none' stroke='%232B7BAE' stroke-width='3'/%3E%3C/svg%3E" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Tailwind (Play CDN) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:   { DEFAULT: '#20242B', soft: '#5C6570', faint: '#8891A0' },
+          paper: '#FFFFFF',
+          mist:  '#F5F7F9',
+          accent: {
+            50:  '#EFF8FC',
+            100: '#DCF0F8',
+            200: '#B9E3F3',
+            300: '#8ECAE6',
+            400: '#5FAEDB',
+            500: '#3B93C9',
+            600: '#2B7BAE',
+            700: '#1F5F8A',
+            DEFAULT: '#8ECAE6'
+          },
+        },
+        fontFamily: {
+          display: ['Montserrat', 'ui-sans-serif', 'sans-serif'],
+          sans: ['Inter', 'ui-sans-serif', 'sans-serif'],
+        },
+        boxShadow: {
+          floating: '0 25px 70px -20px rgba(32, 36, 43, 0.28)',
+          card: '0 2px 10px rgba(32, 36, 43, 0.05)',
+          cardHover: '0 22px 40px -18px rgba(32, 36, 43, 0.22)',
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; }
+
+  ::selection { background: #8ECAE6; color: #20242B; }
+
+  /* Scroll reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.9s cubic-bezier(0.16,1,0.3,1), transform 0.9s cubic-bezier(0.16,1,0.3,1);
+    transition-delay: var(--delay, 0ms);
+  }
+  .reveal.in-view { opacity: 1; transform: translateY(0); }
+
+  /* Hero image slow settle-zoom on load */
+  @keyframes hero-zoom {
+    from { transform: scale(1.14); }
+    to { transform: scale(1); }
+  }
+  .hero-img { animation: hero-zoom 9s cubic-bezier(0.16,1,0.3,1) forwards; }
+
+  @keyframes soft-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+  .float-slow { animation: soft-float 7s ease-in-out infinite; }
+
+  /* Accessible focus states */
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid #2B7BAE;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .hero-img { animation: none !important; transform: scale(1) !important; }
+    .float-slow { animation: none !important; }
+  }
+
+  .card-lift { transition: transform 0.6s cubic-bezier(0.16,1,0.3,1), box-shadow 0.6s cubic-bezier(0.16,1,0.3,1); }
+  .card-lift:hover { transform: translateY(-6px); }
+
+  .img-zoom { transition: transform 1.1s cubic-bezier(0.16,1,0.3,1); }
+  .img-zoom-wrap:hover .img-zoom { transform: scale(1.06); }
+</style>
+
+<!-- Strukturierte Daten fuer lokale Suche (SEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Matei Reinigungs Service",
+  "description": "Familiengefuehrter Reinigungsservice fuer Bueros, Firmen, Schulen, gewerbliche Objekte und private Haushalte in Graz, Graz-Umgebung und Linz-Land.",
+  "areaServed": [
+    { "@type": "City", "name": "Graz" },
+    { "@type": "AdministrativeArea", "name": "Graz-Umgebung" },
+    { "@type": "AdministrativeArea", "name": "Linz-Land" }
+  ],
+  "email": "mateisystems.at@gmail.com",
+  "telephone": "+43-681-84141143",
+  "priceRange": "€€",
+  "address": { "@type": "PostalAddress", "addressRegion": "Steiermark / Oberoesterreich", "addressCountry": "AT" }
+}
+</script>
+</head>
+
+<body class="bg-paper text-ink antialiased selection:bg-accent-300">
+
+<!-- ============================================================ -->
+<!-- HEADER / NAVIGATION                                           -->
+<!-- ============================================================ -->
+<header class="fixed top-0 inset-x-0 z-50 bg-white/85 backdrop-blur-md border-b border-ink/5">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="h-20 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 shrink-0" aria-label="Matei Reinigungs Service – Start">
+        <span class="relative inline-flex h-8 w-8 shrink-0">
+          <span class="absolute left-0 top-0 h-6 w-6 rounded-full bg-accent-300"></span>
+          <span class="absolute right-0 bottom-0 h-6 w-6 rounded-full border-[2.5px] border-accent-600"></span>
+        </span>
+        <span class="font-display leading-none">
+          <span class="block font-extrabold text-[15px] sm:text-base tracking-tight text-ink">MATEI</span>
+          <span class="block font-medium text-[10px] sm:text-[11px] tracking-[0.18em] text-ink-soft uppercase">Reinigungs Service</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-9 text-[15px] font-medium text-ink-soft">
+        <a href="#ueber-uns" class="hover:text-ink transition-colors">Über uns</a>
+        <a href="#leistungen" class="hover:text-ink transition-colors">Leistungen</a>
+        <a href="#warum-wir" class="hover:text-ink transition-colors">Warum wir</a>
+        <a href="#einzugsgebiet" class="hover:text-ink transition-colors">Einzugsgebiet</a>
+        <a href="#kontakt" class="hover:text-ink transition-colors">Kontakt</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="https://wa.me/4368184141143?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Reinigungsdienstleistungen."
+           target="_blank" rel="noopener"
+           class="hidden sm:inline-flex items-center gap-2 rounded-full bg-accent-600 hover:bg-accent-700 text-white text-sm font-semibold pl-4 pr-5 py-2.5 transition-colors shadow-card">
+          <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current"><path d="M12 2C6.48 2 2 6.36 2 11.75c0 2.02.63 3.9 1.72 5.46L2.5 21.5l4.46-1.16A9.98 9.98 0 0 0 12 21.5c5.52 0 10-4.36 10-9.75S17.52 2 12 2Zm0 17.7c-1.6 0-3.1-.44-4.38-1.2l-.31-.19-2.7.7.72-2.62-.2-.32a7.75 7.75 0 0 1-1.23-4.24C3.9 7.4 7.53 3.95 12 3.95s8.1 3.45 8.1 7.8-3.63 7.95-8.1 7.95Zm4.42-5.87c-.24-.12-1.44-.7-1.66-.78-.22-.08-.39-.12-.55.12-.16.24-.63.78-.78.94-.14.16-.28.18-.53.06-.24-.12-1.02-.37-1.95-1.2-.72-.63-1.2-1.42-1.35-1.66-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.3-.75-1.78-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.42.06-.64.3-.22.24-.84.81-.84 1.98s.86 2.3.98 2.46c.12.16 1.7 2.55 4.1 3.58.57.25 1.02.4 1.37.5.58.18 1.1.16 1.51.1.46-.07 1.44-.58 1.64-1.15.2-.57.2-1.05.14-1.15-.06-.1-.22-.16-.46-.28Z"/></svg>
+          WhatsApp
+        </a>
+        <button id="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu"
+                class="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-full hover:bg-ink/5 transition-colors">
+          <svg id="icon-burger" viewBox="0 0 24 24" class="h-6 w-6 stroke-ink" fill="none" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6.5" x2="21" y2="6.5"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17.5" x2="21" y2="17.5"/></svg>
+          <svg id="icon-close" viewBox="0 0 24 24" class="hidden h-6 w-6 stroke-ink" fill="none" stroke-width="1.8" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-ink/5 bg-white">
+    <nav class="flex flex-col px-5 py-3 text-[15px] font-medium text-ink-soft">
+      <a href="#ueber-uns" class="py-3 border-b border-ink/5">Über uns</a>
+      <a href="#leistungen" class="py-3 border-b border-ink/5">Leistungen</a>
+      <a href="#warum-wir" class="py-3 border-b border-ink/5">Warum wir</a>
+      <a href="#einzugsgebiet" class="py-3 border-b border-ink/5">Einzugsgebiet</a>
+      <a href="#kontakt" class="py-3">Kontakt</a>
+      <a href="https://wa.me/4368184141143?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Reinigungsdienstleistungen."
+         target="_blank" rel="noopener"
+         class="mt-3 mb-2 inline-flex items-center justify-center gap-2 rounded-full bg-accent-600 text-white font-semibold px-5 py-3">
+        WhatsApp schreiben
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- HERO                                                          -->
+<!-- ============================================================ -->
+<section id="top" class="relative min-h-[94vh] flex items-end overflow-hidden bg-ink">
+  <div class="absolute inset-0">
+    <img src="https://images.unsplash.com/photo-1745015446589-7ee6f702d8c1?auto=format&fit=crop&w=2000&q=80"
+         alt="Moderne Glasfassade eines Bürogebäudes"
+         class="hero-img h-full w-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/25"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/10 to-transparent"></div>
+  </div>
+
+  <div class="relative w-full max-w-7xl mx-auto px-5 sm:px-8 pt-36 pb-24 md:pb-28">
+    <div class="max-w-2xl reveal in-view">
+      <span class="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur border border-white/15 px-4 py-1.5 text-xs font-semibold tracking-[0.12em] text-white/90 uppercase">
+        Familiengeführt · Graz &amp; Linz-Land
+      </span>
+      <h1 class="mt-6 font-display font-extrabold text-white text-[2.5rem] leading-[1.1] sm:text-5xl lg:text-6xl lg:leading-[1.08] tracking-tight">
+        Saubere Räume<br />schaffen Vertrauen.
+      </h1>
+      <p class="mt-6 text-lg text-white/80 leading-relaxed max-w-xl">
+        Matei Reinigungs Service ist Ihr zuverlässiger Partner für professionelle Gebäudereinigung in Graz, Graz-Umgebung und Linz-Land — gründlich, pünktlich und zu fairen Preisen.
+      </p>
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="https://wa.me/4368184141143?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Reinigungsdienstleistungen."
+           target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2.5 rounded-full bg-accent-600 hover:bg-accent-700 text-white font-semibold px-7 py-4 transition-colors shadow-floating">
+          <svg viewBox="0 0 24 24" class="h-5 w-5 fill-current"><path d="M12 2C6.48 2 2 6.36 2 11.75c0 2.02.63 3.9 1.72 5.46L2.5 21.5l4.46-1.16A9.98 9.98 0 0 0 12 21.5c5.52 0 10-4.36 10-9.75S17.52 2 12 2Zm0 17.7c-1.6 0-3.1-.44-4.38-1.2l-.31-.19-2.7.7.72-2.62-.2-.32a7.75 7.75 0 0 1-1.23-4.24C3.9 7.4 7.53 3.95 12 3.95s8.1 3.45 8.1 7.8-3.63 7.95-8.1 7.95Zm4.42-5.87c-.24-.12-1.44-.7-1.66-.78-.22-.08-.39-.12-.55.12-.16.24-.63.78-.78.94-.14.16-.28.18-.53.06-.24-.12-1.02-.37-1.95-1.2-.72-.63-1.2-1.42-1.35-1.66-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.3-.75-1.78-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.42.06-.64.3-.22.24-.84.81-.84 1.98s.86 2.3.98 2.46c.12.16 1.7 2.55 4.1 3.58.57.25 1.02.4 1.37.5.58.18 1.1.16 1.51.1.46-.07 1.44-.58 1.64-1.15.2-.57.2-1.05.14-1.15-.06-.1-.22-.16-.46-.28Z"/></svg>
+          Jetzt auf WhatsApp anfragen
+        </a>
+        <a href="#leistungen"
+           class="inline-flex items-center gap-2 rounded-full border border-white/30 hover:bg-white/10 text-white font-semibold px-7 py-4 transition-colors">
+          Unsere Leistungen
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Floating USP strip, overlapping hero -->
+<div class="relative z-10 -mt-10 md:-mt-12 px-5 sm:px-8">
+  <div class="reveal max-w-5xl mx-auto rounded-3xl bg-white shadow-floating border border-ink/5 px-6 sm:px-10 py-7 grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-4">
+    <div class="flex items-center gap-3">
+      <span class="shrink-0 inline-flex h-10 w-10 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-6h4v6"/></svg>
+      </span>
+      <span class="text-sm sm:text-[15px] font-semibold text-ink">Familiengeführt</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="shrink-0 inline-flex h-10 w-10 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 4.5 6v6c0 5 3.2 7.9 7.5 9 4.3-1.1 7.5-4 7.5-9V6L12 3.5Z"/><path d="m9 12.3 2.1 2.1 4-4.2"/></svg>
+      </span>
+      <span class="text-sm sm:text-[15px] font-semibold text-ink">Zuverlässig</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="shrink-0 inline-flex h-10 w-10 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.2"/><path d="M8.3 13.5 7 20.5l5-2.6 5 2.6-1.3-7"/></svg>
+      </span>
+      <span class="text-sm sm:text-[15px] font-semibold text-ink">Professionell</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="shrink-0 inline-flex h-10 w-10 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4h6a1 1 0 0 1 1 1v6l-8.5 8.5a1.4 1.4 0 0 1-2 0l-5-5a1.4 1.4 0 0 1 0-2L11 4Z"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="text-sm sm:text-[15px] font-semibold text-ink">Kostengünstig</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- ÜBER UNS                                                      -->
+<!-- ============================================================ -->
+<section id="ueber-uns" class="relative py-28 md:py-36 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+    <div class="reveal order-2 lg:order-1">
+      <span class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.16em] text-accent-600 uppercase">
+        <span class="h-1.5 w-1.5 rounded-full bg-accent-500"></span> Über uns
+      </span>
+      <h2 class="mt-4 font-display font-bold text-3xl sm:text-4xl text-ink tracking-tight leading-tight">
+        Familiensache.<br />Mit Herz und Sorgfalt.
+      </h2>
+      <div class="mt-6 space-y-4 text-[17px] text-ink-soft leading-relaxed">
+        <p>Matei Reinigungs Service ist ein familiengeführtes Unternehmen – geführt von uns, Vater und Sohn, mit einem gemeinsamen Anspruch: Räume, in denen man sich wohlfühlt.</p>
+        <p>Wir übernehmen die Reinigung selbst in die Hand, statt sie an anonyme Großbetriebe weiterzureichen. Das bedeutet für Sie feste Ansprechpartner, kurze Wege und Arbeit, auf die Verlass ist.</p>
+        <p>Ob Büro, Schule, Firma oder Zuhause – wir behandeln jeden Auftrag mit derselben Sorgfalt, die wir uns selbst wünschen würden.</p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-3 gap-6 border-t border-ink/10 pt-8">
+        <div>
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-accent-600" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 4.5 6v6c0 5 3.2 7.9 7.5 9 4.3-1.1 7.5-4 7.5-9V6L12 3.5Z"/></svg>
+          <p class="mt-2.5 text-sm font-semibold text-ink">Verlässlichkeit</p>
+          <p class="text-sm text-ink-faint mt-0.5">Termintreue, auf die Sie bauen können</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-accent-600" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><line x1="16" y1="16" x2="20.5" y2="20.5"/></svg>
+          <p class="mt-2.5 text-sm font-semibold text-ink">Sorgfalt</p>
+          <p class="text-sm text-ink-faint mt-0.5">Jeder Winkel zählt für uns</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-accent-600" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5c0-3 3.5-4.5 8-4.5s8 1.5 8 4.5"/><circle cx="12" cy="7.5" r="3.5"/></svg>
+          <p class="mt-2.5 text-sm font-semibold text-ink">Fairness</p>
+          <p class="text-sm text-ink-faint mt-0.5">Ehrliche, transparente Preise</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal order-1 lg:order-2 relative">
+      <div class="img-zoom-wrap relative rounded-3xl overflow-hidden shadow-cardHover aspect-[4/5] lg:aspect-[5/6]">
+        <img src="https://images.unsplash.com/photo-1768609239321-1cfe14893e80?auto=format&fit=crop&w=1200&q=80"
+             alt="Hell und makellos gereinigter, moderner Wohn- und Arbeitsraum"
+             class="img-zoom h-full w-full object-cover" />
+      </div>
+      <div class="hidden sm:block absolute -bottom-7 -left-7 h-24 w-24 rounded-full bg-accent-200/70 blur-2xl float-slow"></div>
+      <div class="hidden sm:flex absolute -top-6 -right-6 h-20 w-20 rounded-2xl bg-white shadow-floating items-center justify-center">
+        <span class="relative inline-flex h-9 w-9">
+          <span class="absolute left-0 top-0 h-6 w-6 rounded-full bg-accent-300"></span>
+          <span class="absolute right-0 bottom-0 h-6 w-6 rounded-full border-2 border-accent-600"></span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- LEISTUNGEN                                                    -->
+<!-- ============================================================ -->
+<section id="leistungen" class="relative bg-mist py-28 md:py-36">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="reveal max-w-2xl">
+      <span class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.16em] text-accent-600 uppercase">
+        <span class="h-1.5 w-1.5 rounded-full bg-accent-500"></span> Leistungen
+      </span>
+      <h2 class="mt-4 font-display font-bold text-3xl sm:text-4xl text-ink tracking-tight">Reinigung, ganz nach Ihrem Bedarf</h2>
+      <p class="mt-4 text-[17px] text-ink-soft leading-relaxed">Innen wie außen – für gewerbliche und private Räume in Graz, Graz-Umgebung und Linz-Land.</p>
+    </div>
+
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Büroreinigung -->
+      <div class="reveal card-lift bg-white rounded-2xl p-8 shadow-card border border-ink/5" style="--delay:0ms">
+        <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="1"/><line x1="9" y1="7" x2="10.5" y2="7"/><line x1="13.5" y1="7" x2="15" y2="7"/><line x1="9" y1="10.5" x2="10.5" y2="10.5"/><line x1="13.5" y1="10.5" x2="15" y2="10.5"/><line x1="9" y1="14" x2="10.5" y2="14"/><line x1="13.5" y1="14" x2="15" y2="14"/><rect x="10.4" y="17.3" width="3.2" height="3.7"/></svg>
+        </span>
+        <h3 class="mt-5 font-display font-bold text-lg text-ink">Büroreinigung</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Regelmäßige Unterhaltsreinigung für Büros und Firmen – von Arbeitsplätzen bis Gemeinschaftsbereichen.</p>
+      </div>
+
+      <!-- Schulreinigung -->
+      <div class="reveal card-lift bg-white rounded-2xl p-8 shadow-card border border-ink/5" style="--delay:80ms">
+        <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9Z"/><path d="M6.5 11v4.5c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5V11"/><line x1="21.5" y1="9" x2="21.5" y2="16"/></svg>
+        </span>
+        <h3 class="mt-5 font-display font-bold text-lg text-ink">Schulreinigung</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Gründliche, hygienische Reinigung für Schulen und Bildungseinrichtungen.</p>
+      </div>
+
+      <!-- Gewerbereinigung -->
+      <div class="reveal card-lift bg-white rounded-2xl p-8 shadow-card border border-ink/5" style="--delay:160ms">
+        <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="9.5" width="17" height="10.5" rx="1"/><path d="M8.5 9.5V7a3.5 3.5 0 0 1 7 0v2.5"/><line x1="3.5" y1="13.5" x2="20.5" y2="13.5"/></svg>
+        </span>
+        <h3 class="mt-5 font-display font-bold text-lg text-ink">Gewerbereinigung</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Für Geschäfte, Praxen und gewerbliche Objekte jeder Größe.</p>
+      </div>
+
+      <!-- Privathaushalte -->
+      <div class="reveal card-lift bg-white rounded-2xl p-8 shadow-card border border-ink/5" style="--delay:0ms">
+        <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-6h4v6"/></svg>
+        </span>
+        <h3 class="mt-5 font-display font-bold text-lg text-ink">Privathaushalte</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Zuverlässige Haushaltsreinigung – regelmäßig oder ganz nach Bedarf.</p>
+      </div>
+
+      <!-- Außenreinigung -->
+      <div class="reveal card-lift bg-white rounded-2xl p-8 shadow-card border border-ink/5" style="--delay:80ms">
+        <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1"/><line x1="12" y1="4" x2="12" y2="20"/><line x1="4" y1="12" x2="20" y2="12"/></svg>
+        </span>
+        <h3 class="mt-5 font-display font-bold text-lg text-ink">Außenreinigung</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Eingangsbereiche, Fenster und Außenanlagen – innen wie außen aus einer Hand.</p>
+      </div>
+
+      <!-- Grund- & Sonderreinigung -->
+      <div class="reveal card-lift bg-white rounded-2xl p-8 shadow-card border border-ink/5" style="--delay:160ms">
+        <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3.5M12 17.5V21M3 12h3.5M17.5 12H21M6 6l2.2 2.2M15.8 15.8 18 18M18 6l-2.2 2.2M8.2 15.8 6 18"/></svg>
+        </span>
+        <h3 class="mt-5 font-display font-bold text-lg text-ink">Grund- &amp; Sonderreinigung</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Tiefenreinigung für besondere Anlässe oder nach Renovierungen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- WARUM WIR                                                     -->
+<!-- ============================================================ -->
+<section id="warum-wir" class="relative py-28 md:py-36">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+    <div class="reveal relative">
+      <div class="img-zoom-wrap relative rounded-3xl overflow-hidden shadow-cardHover aspect-[4/5] lg:aspect-[5/6]">
+        <img src="https://images.unsplash.com/photo-1763689157745-928eb488eacf?auto=format&fit=crop&w=1200&q=80"
+             alt="Reinigungsutensilien vor einem frisch geputzten Fenster"
+             class="img-zoom h-full w-full object-cover" />
+      </div>
+      <div class="hidden sm:block absolute -top-8 -right-8 h-28 w-28 rounded-full bg-accent-200/60 blur-2xl float-slow"></div>
+    </div>
+
+    <div class="reveal">
+      <span class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.16em] text-accent-600 uppercase">
+        <span class="h-1.5 w-1.5 rounded-full bg-accent-500"></span> Warum wir
+      </span>
+      <h2 class="mt-4 font-display font-bold text-3xl sm:text-4xl text-ink tracking-tight leading-tight">Was uns von anderen unterscheidet</h2>
+      <p class="mt-4 text-[17px] text-ink-soft leading-relaxed">Kein anonymer Großbetrieb – sondern zwei Menschen, die für ihre Arbeit geradestehen.</p>
+
+      <div class="mt-10 space-y-7">
+        <div class="flex gap-5">
+          <span class="shrink-0 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4h6a1 1 0 0 1 1 1v6l-8.5 8.5a1.4 1.4 0 0 1-2 0l-5-5a1.4 1.4 0 0 1 0-2L11 4Z"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <div>
+            <h3 class="font-display font-bold text-ink text-[17px]">Kosteneffizienz</h3>
+            <p class="mt-1 text-[15px] text-ink-soft leading-relaxed">Faire, transparente Preise ohne versteckte Kosten – Qualität muss nicht teuer sein.</p>
+          </div>
+        </div>
+        <div class="flex gap-5">
+          <span class="shrink-0 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.3"/><path d="M12 7.5V12l3 2"/></svg>
+          </span>
+          <div>
+            <h3 class="font-display font-bold text-ink text-[17px]">Pünktlichkeit</h3>
+            <p class="mt-1 text-[15px] text-ink-soft leading-relaxed">Wir halten Termine ein, auf die Sie sich verlassen können.</p>
+          </div>
+        </div>
+        <div class="flex gap-5">
+          <span class="shrink-0 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.3" y1="15.3" x2="20" y2="20"/></svg>
+          </span>
+          <div>
+            <h3 class="font-display font-bold text-ink text-[17px]">Gründlichkeit</h3>
+            <p class="mt-1 text-[15px] text-ink-soft leading-relaxed">Jeder Winkel zählt. Wir arbeiten sorgfältig statt oberflächlich.</p>
+          </div>
+        </div>
+        <div class="flex gap-5">
+          <span class="shrink-0 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-accent-50 text-accent-600">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h11.5M4 12h16M4 17h9"/><circle cx="18.5" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="7.5" cy="17" r="1.6" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <div>
+            <h3 class="font-display font-bold text-ink text-[17px]">Flexibilität</h3>
+            <p class="mt-1 text-[15px] text-ink-soft leading-relaxed">Individuelle Lösungen, angepasst an Ihren Bedarf und Zeitplan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- EINZUGSGEBIET                                                 -->
+<!-- ============================================================ -->
+<section id="einzugsgebiet" class="relative bg-mist py-28 md:py-36 overflow-hidden">
+  <div class="hidden md:block absolute -top-24 -left-16 h-72 w-72 rounded-full bg-accent-200/40 blur-3xl"></div>
+  <div class="hidden md:block absolute -bottom-24 -right-16 h-72 w-72 rounded-full bg-accent-300/30 blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="reveal max-w-2xl mx-auto text-center">
+      <span class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.16em] text-accent-600 uppercase">
+        <span class="h-1.5 w-1.5 rounded-full bg-accent-500"></span> Einzugsgebiet
+      </span>
+      <h2 class="mt-4 font-display font-bold text-3xl sm:text-4xl text-ink tracking-tight">Persönlich vor Ort</h2>
+      <p class="mt-4 text-[17px] text-ink-soft leading-relaxed">Wir sind für Sie in folgenden Regionen im Einsatz:</p>
+    </div>
+
+    <div class="mt-14 grid sm:grid-cols-3 gap-6">
+      <div class="reveal card-lift bg-white rounded-2xl p-8 text-center shadow-card border border-ink/5" style="--delay:0ms">
+        <span class="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+        </span>
+        <h3 class="mt-4 font-display font-bold text-lg text-ink">Graz</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Landeshauptstadt der Steiermark – Büros, Schulen und Haushalte in der ganzen Stadt.</p>
+      </div>
+      <div class="reveal card-lift bg-white rounded-2xl p-8 text-center shadow-card border border-ink/5" style="--delay:80ms">
+        <span class="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+        </span>
+        <h3 class="mt-4 font-display font-bold text-lg text-ink">Graz-Umgebung</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Die Umlandgemeinden rund um Graz.</p>
+      </div>
+      <div class="reveal card-lift bg-white rounded-2xl p-8 text-center shadow-card border border-ink/5" style="--delay:160ms">
+        <span class="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+        </span>
+        <h3 class="mt-4 font-display font-bold text-lg text-ink">Linz-Land</h3>
+        <p class="mt-2 text-[15px] text-ink-soft leading-relaxed">Der Bezirk Linz-Land in Oberösterreich.</p>
+      </div>
+    </div>
+
+    <p class="reveal mt-10 text-center text-[15px] text-ink-faint">
+      Ihr Standort ist nicht dabei? Fragen Sie einfach nach – oft ist mehr möglich, als man denkt.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- CTA / KONTAKT (FOOTER-BEREICH)                                -->
+<!-- ============================================================ -->
+<section id="kontakt" class="relative bg-ink py-28 md:py-32 overflow-hidden">
+  <div class="hidden md:block absolute top-0 right-0 h-96 w-96 rounded-full bg-accent-600/20 blur-3xl -translate-y-1/3 translate-x-1/4"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="reveal max-w-xl">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">Bereit für saubere, einladende Räume?</h2>
+      <p class="mt-4 text-lg text-white/70 leading-relaxed">Schreiben Sie uns unverbindlich auf WhatsApp oder per E-Mail – wir melden uns schnellstmöglich zurück.</p>
+    </div>
+
+    <div class="mt-12 grid sm:grid-cols-2 gap-6 max-w-3xl">
+      <a href="https://wa.me/4368184141143?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ihre%20Reinigungsdienstleistungen."
+         target="_blank" rel="noopener"
+         class="reveal card-lift group flex flex-col justify-between rounded-2xl bg-white p-8 shadow-floating">
+        <div>
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-accent-600 text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6 fill-current"><path d="M12 2C6.48 2 2 6.36 2 11.75c0 2.02.63 3.9 1.72 5.46L2.5 21.5l4.46-1.16A9.98 9.98 0 0 0 12 21.5c5.52 0 10-4.36 10-9.75S17.52 2 12 2Zm0 17.7c-1.6 0-3.1-.44-4.38-1.2l-.31-.19-2.7.7.72-2.62-.2-.32a7.75 7.75 0 0 1-1.23-4.24C3.9 7.4 7.53 3.95 12 3.95s8.1 3.45 8.1 7.8-3.63 7.95-8.1 7.95Zm4.42-5.87c-.24-.12-1.44-.7-1.66-.78-.22-.08-.39-.12-.55.12-.16.24-.63.78-.78.94-.14.16-.28.18-.53.06-.24-.12-1.02-.37-1.95-1.2-.72-.63-1.2-1.42-1.35-1.66-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.3-.75-1.78-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.42.06-.64.3-.22.24-.84.81-.84 1.98s.86 2.3.98 2.46c.12.16 1.7 2.55 4.1 3.58.57.25 1.02.4 1.37.5.58.18 1.1.16 1.51.1.46-.07 1.44-.58 1.64-1.15.2-.57.2-1.05.14-1.15-.06-.1-.22-.16-.46-.28Z"/></svg>
+          </span>
+          <h3 class="mt-5 font-display font-bold text-xl text-ink">WhatsApp</h3>
+          <p class="mt-1 text-ink-soft">+43 681 84141143</p>
+        </div>
+        <span class="mt-6 inline-flex items-center gap-2 text-accent-600 font-semibold text-sm">
+          Chat starten
+          <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </a>
+
+      <a href="mailto:mateisystems.at@gmail.com"
+         class="reveal card-lift group flex flex-col justify-between rounded-2xl bg-white p-8 shadow-floating" style="--delay:100ms">
+        <div>
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-accent-600 text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>
+          </span>
+          <h3 class="mt-5 font-display font-bold text-xl text-ink">E-Mail</h3>
+          <p class="mt-1 text-ink-soft break-all">mateisystems.at@gmail.com</p>
+        </div>
+        <span class="mt-6 inline-flex items-center gap-2 text-accent-600 font-semibold text-sm">
+          E-Mail schreiben
+          <svg viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER BOTTOM BAR                                             -->
+<!-- ============================================================ -->
+<footer class="bg-ink border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <div class="flex items-center gap-2.5">
+      <span class="relative inline-flex h-6 w-6 shrink-0">
+        <span class="absolute left-0 top-0 h-[1.1rem] w-[1.1rem] rounded-full bg-accent-300"></span>
+        <span class="absolute right-0 bottom-0 h-[1.1rem] w-[1.1rem] rounded-full border-2 border-accent-400"></span>
+      </span>
+      <span class="text-sm text-white/60">© <span id="year">2026</span> Matei Reinigungs Service · Familiengeführt in Graz &amp; Linz-Land</span>
+    </div>
+    <div class="flex items-center gap-6 text-sm text-white/50">
+      <a href="#" class="hover:text-white/80 transition-colors">Impressum</a>
+      <a href="#" class="hover:text-white/80 transition-colors">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconBurger = document.getElementById('icon-burger');
+  const iconClose = document.getElementById('icon-close');
+
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    iconBurger.classList.toggle('hidden');
+    iconClose.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+
+  mobileMenu.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      iconBurger.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Scroll-reveal animations
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14, rootMargin: '0px 0px -60px 0px' });
+
+    revealEls.forEach((el) => observer.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('in-view'));
+  }
+</script>
+</body>
+</html>
